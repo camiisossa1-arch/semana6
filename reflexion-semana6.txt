@@ -1,1 +1,9 @@
-��
+Esta semana aprendí a crear un servidor con Node.js y Express.
+Comprendí que JSON es el formato estándar para enviar datos entre aplicaciones.
+Usar app.use(express.json()) me permite leer lo que el usuario envía.
+Con req.body puedo acceder a nombre, mensaje, tipo y descripción de las peticiones.
+Crear rutas /registro e /incidencia me sirve para organizar reportes comunitarios.
+Esta práctica me ayuda a entender cómo funcionan las APIs en la vida real.
+Recibir datos estructurados hace que los servicios sean más claros y eficientes.
+Aprendí a usar git para subir mi código a GitHub como evidencia.
+Ahora veo la importancia de programar soluciones para necesidades de la comunidad.
